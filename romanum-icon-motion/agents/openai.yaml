@@ -1,0 +1,4 @@
+interface:
+  display_name: "Icon motion"
+  short_description: "Calm Roblox icons where one at a time performs a move that suits it"
+  default_prompt: "Use $romanum-icon-motion to animate my HUD's side buttons: a calm set where one icon at a time spins, glints or swings, with hover, press, news and reduced motion."
