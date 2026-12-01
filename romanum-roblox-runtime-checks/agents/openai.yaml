@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox runtime checks"
+  short_description: "Plan and verify Roblox runtime tests"
+  default_prompt: "Use $romanum-roblox-runtime-checks to verify my Roblox gameplay change and record what actually ran."
