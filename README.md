@@ -4,6 +4,7 @@ Portable Roblox research and design guides. Romanum's assistant and MCP read the
 
 | Area | Skill | Use it for |
 | --- | --- | --- |
+| Engineering | [Roblox runtime checks](romanum-roblox-runtime-checks/SKILL.md) | Evidence-based Studio checks for multiplayer, persistence, purchases and performance |
 | Research | [Genre analysis](romanum-genre-analysis/SKILL.md) | Public evidence, patterns and competition |
 | Research | [Game teardown](romanum-game-teardown/SKILL.md) | Observed gameplay, design hypotheses and follow-up checks |
 | Design | [Game design](romanum-game-design/SKILL.md) | Audience briefs, existing-game research, core loops and prototypes |
