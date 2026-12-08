@@ -31,3 +31,9 @@ During reveal, a deliberate advance first completes the current message; a subse
 Test one-/two-/three-line swaps, rapid replacement, close during pause, skip at every stage, long/localized text, combined-character/emoji sequences, viewport changes and moving speakers. For shaping-sensitive scripts, retain native text shaping; a per-glyph renderer must prove correct output or fall back to native reveal.
 
 Deliver the requested design or implementation with a brief visual check against the reference and approved project assets. Report measured facts separately from tuning proposals and state which runtime checks passed. This skill does not authorize publication, deployment, external communication or asset redistribution.
+
+## Lessons
+
+- To silence every world prompt during dialogue—including prompts created by server scripts—set the client's `ProximityPromptService.MaxPromptsVisible` and `MaxIndicatorsVisible` to `0` and restore their exact previous values once the dialogue has faded. Avoid toggling `ProximityPromptService.Enabled` directly if menus and cutscenes also save and restore it.
+- Nearby world prompts can steal the dialogue advance key press. Disable local `ProximityPrompt` activation while dialogue is open and restore prior prompt state cleanly when it closes.
+- A speaker looking away in the world will also look away inside a ViewportFrame portrait if framed from world orientation. Frame talk portraits relative to the head's own front face, independent of the world camera and the speaker's scene facing.

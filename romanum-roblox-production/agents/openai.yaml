@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox production correctness"
+  short_description: "Profiles, earned mutations and delivery evidence"
+  default_prompt: "Use $romanum-roblox-production to review this Roblox state or delivery change and verify the relevant contracts."

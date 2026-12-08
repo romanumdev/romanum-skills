@@ -10,6 +10,8 @@ A decorated shop reads as an event when its frame is part of the show: the panel
 
 This skill covers the motion and assembly. Use [romanum-ui-workflow](../romanum-ui-workflow/SKILL.md) for the concept and its approval, and [romanum-game-economy](../romanum-game-economy/SKILL.md) for prices and odds. Paid random items follow Roblox's rules whatever the shop looks like.
 
+For a full themed shop journey, use [Janna's ocean-themed UI study](../romanum-ui-workflow/references/janna-ocean-ui.md) alongside this motion guide. Carry the project's theme from entry through reward and owned confirmation while keeping balance, detail, purchase and close controls clear. Its reply raises a useful repeat-use concern: offer a fast reopening path rather than making every buyer replay a showcase entrance. The study separates that recommendation from observed behavior.
+
 ## Workflow
 
 **Layout reference -> imagegen concept with the props -> approval -> imagegen extraction of each prop -> key, trim and upload -> native panel -> prop choreography -> flagged test in Studio.**

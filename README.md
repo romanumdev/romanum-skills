@@ -1,6 +1,6 @@
 # Romanum skills
 
-Portable Roblox research and design guides. Romanum's assistant and MCP read these same files.
+Portable Roblox research, design and production guides. Romanum's assistant and MCP read these same files.
 
 | Area | Skill | Use it for |
 | --- | --- | --- |
@@ -10,6 +10,7 @@ Portable Roblox research and design guides. Romanum's assistant and MCP read the
 | Design | [Game design](romanum-game-design/SKILL.md) | Audience briefs, existing-game research, core loops and prototypes |
 | Design | [Game economy](romanum-game-economy/SKILL.md) | Progression balance, optional purchases and measured experiments |
 | Design | [Player onboarding](romanum-player-onboarding/SKILL.md) | First-session learning and measured iteration |
+| Implementation | [Roblox production](romanum-roblox-production/SKILL.md) | Profile ownership, earned transactions, source parity and acceptance evidence |
 | Creative | [Thumbnail design](romanum-thumbnail-design/SKILL.md) | Thumbnails, icons, brainrot audience guide and character references |
 | Creative | [UI workflow](romanum-ui-workflow/SKILL.md) | Library reuse, visual review, separate assets and native Roblox UI |
 | Creative | [Animated event shop](romanum-animated-event-shop/SKILL.md) | Decorated shop windows whose props pop in one by one and keep moving |

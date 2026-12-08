@@ -1,6 +1,6 @@
 # lawral reference: visible contract and provenance
 
-Source: [lawral (@lawrald), custom water waves for a Roblox project](https://x.com/lawrald/status/2106884455126458465?s=46), posted October 4, 2026. Actual source media inspected October 6, 2026. Clip metadata: approximately 13.696 seconds, 1280 × 720. The reference is a visual target for the user's Tensura/Tempest game; it is not permission to replace its existing water implementation.
+Source: [lawral (@lawrald), custom water waves for a Roblox project](https://x.com/lawrald/status/2106884455126458465?s=46), posted October 4, 2026. Actual source media inspected October 6, 2026. Clip metadata: approximately 13.696 seconds, 1280 × 720. The reference is a visual target for a stylized Roblox water surface; it is not permission to replace an existing water implementation without approval.
 
 ## Frame-grounded observations
 
@@ -23,11 +23,11 @@ Broad cyan crest bands plausibly come from a combination of orientation, light r
 ## Creator statements
 
 - [Grid/performance reply](https://x.com/lawrald/status/2107218852539195876): the creator reported about 230 FPS using a 50 × 50 grid and planned LOD work to improve performance and expand coverage. The reply does not define whether the grid counts cells, vertices, or bones, nor provide hardware or profiler data
-- [iPhone reply](https://x.com/lawrald/status/2107226586324062696): the creator reported reaching their iPhone's maximum FPS without LODs and hoped LODs would improve broader compatibility. This is anecdotal, not a device matrix or a benchmark of the Tempest scene
+- [iPhone reply](https://x.com/lawrald/status/2107226586324062696): the creator reported reaching their iPhone's maximum FPS without LODs and hoped LODs would improve broader compatibility. This is anecdotal, not a device matrix or a benchmark of any target scene
 - [Availability reply](https://x.com/lawrald/status/2107227404553097453): the creator was not planning to sell the water at that time. Do not assume the code or assets are available or licensed for reuse
 
 Inspected post replies and nearby creator context did not disclose exact deformation, material, or foam-spawning code. Preserve attribution and create original textures/code for any implementation.
 
-## Tempest adaptation
+## Sheltered-scene adaptation
 
 Retain the blue-to-cyan color/value relationship, smooth rolling relief, fine detail, and selective white activity. The source's open-water test uses strong swell; a sheltered cave pool may benefit from lower amplitude, slower travel, fewer whitecaps, and localized glints under cave lights. That is a setting-specific proposal, not a trait shown in the source. Keep the current selected implementation until a new implementation change is explicitly requested.

@@ -10,6 +10,10 @@ Use actual user-provided or verified licensed stud textures where they reinforce
 
 The [shop example](../assets/references/world-shop.png) uses a sign, local lights, an NPC counter and a conspicuous interaction pad to identify its purpose. Extract the wayfinding principle; do not copy its watermark, branding or full arrangement.
 
+## Rock and cliff depth
+
+For layered cliffs and valley walls, read the user's [rock-depth study](rock-depth.md): offset broad masses and turning planes, stepped silhouettes, ledge-following grass caps and staggered bases create depth. Establish those forms before the stud finish, preserve the route, and review both player-facing and three-quarter views under neutral lighting. The study separates visible cues from adaptation advice and records the exact Library source.
+
 ## Water boundary
 
 The island and harbour screenshots show a pale/white band near land and rock intersections, a lighter cyan transition, then stronger blue water with a broad cellular/wave-like surface pattern. The edge helps separate solid land from water. Preserve that layered, stylised feel and the varying contours around objects.

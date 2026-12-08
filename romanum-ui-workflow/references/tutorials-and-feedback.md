@@ -6,6 +6,8 @@ The supplied design guide describes an incremental game and reports observations
 
 Use one obvious target and a few words: highlight the actual control or object, point beside it, and advance when the relevant action really completes. Avoid opening paragraphs. Tutorial progress should follow game state rather than a timer; skip already-completed steps when the player acts ahead.
 
+Read back the implemented action, reward and button copy in context, including acquired-language and dynamic text. The player should understand the required action, gain and next step; remove accidental jargon without guessing its intended meaning.
+
 For navigation, use a world pointer or a short route of arrows. For a first-time menu action, a temporary dimming layer and live target highlight can help. Track the target as the camera, viewport or scroll position changes. Do not paint a fake target into a screenshot or cover the real hit area, price or skip control with the arrow.
 
 Open the [00:41 frame](../assets/references/destroy-the-moon/references/t_41.00.jpg) for the bright button/white arrow against a dim scene, and [00:41.60](../assets/references/destroy-the-moon/references/t_41.60.jpg) for the following panel's explicit reset warning and before/after values. Borrow that visual clarity without inheriting its reset rules or multipliers.
@@ -35,3 +37,5 @@ Possible starting durations: press/release about 0.08-0.15 seconds each way; gai
 ## Review in motion
 
 Try rapid gains, multiple levels, opening a shop during the tutorial, skip, death/reset and rejoin. Check that pointers stop targeting closed or missing controls, audio stops with its text, and repeated events do not duplicate rewards. Inspect actual phone input and controller navigation. An optional reviewer can compare screenshots to the concept, but screenshots alone cannot verify sound, timing or responsiveness.
+
+Where affected, include the real reward trigger with Roblox pause/People UI and other active prompts; verify a reachable close/claim action and accurate current values. Listen to every required content/zone trigger in scope, recording skipped branches explicitly. Use a proportionate [runtime verification record](../../romanum-roblox-production/references/verification.md).

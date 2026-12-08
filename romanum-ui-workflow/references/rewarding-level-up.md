@@ -27,4 +27,4 @@ This is the owner's five-step recipe for making a level-up feel earned. Use the 
 - Let the player skip or tap through, and keep movement and the game visible. Under Reduced Motion, keep the bar, the text and the reward and drop the shake and flashing.
 - Pool and clean up every orb, mesh, particle and sound when the sequence ends or is skipped.
 
-See also [tutorials and feedback](tutorials-and-feedback.md#layer-the-feedback) for how this fits with smaller feedback.
+See also [tutorials and feedback](tutorials-and-feedback.md#layer-the-feedback) for how this fits with smaller feedback. For a themed shop-to-reward sequence, [Janna's ocean UI study](janna-ocean-ui.md) shows a separate staged reward presentation and an identifiable result before returning to the shop; its derived checks cover skip, repeat use and actual owned state.

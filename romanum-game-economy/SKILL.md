@@ -12,6 +12,8 @@ Help the developer offer understandable value while keeping the core game enjoya
 
 Map currency sources, spending sinks, storage caps, unlocks, trading and offline rewards. Separate permanent ownership from temporary benefits and repeat purchases. Use observed earn rates and costs where available; label proposed balancing values as assumptions.
 
+Keep recurring rewards useful throughout progression: currency rewards always scale with the approved progression or earning basis, and non-currency rewards retain their intended value. For reward sources, multiplier composition and preview/grant checks, read [progression-scaled rewards](references/progression-scaled-rewards.md).
+
 Compare the path of a new player, an experienced non-payer and a player using the proposed benefit. Identify whether a boost skips the next meaningful choice, removes a currency sink or accelerates content exhaustion. Check social effects too: an individual advantage may make competition less enjoyable for everyone else. Fix broken controls, onboarding and unfair losses directly rather than selling relief from them.
 
 ## Use the right evidence
@@ -29,6 +31,8 @@ Test one material change with a named baseline, comparable cohort/window, primar
 ## Implementation handoff
 
 For Roblox developer products, verify the current [official purchase guidance](https://create.roblox.com/docs/production/monetization/developer-products). Grant purchases through server-side `ProcessReceipt`, with durable duplicate handling and validation; a purchase-prompt closing event is not a successful receipt. Check current rules before paid random rewards or regional offers. Do not enable sales or spend Robux as a side effect of drafting a plan. Roblox's external-purchase test mode can still cost Robux.
+
+For earned inventory/acquisition, economic-value provenance and shared payouts, read [acquisition and shared rewards](references/acquisition-and-shared-rewards.md). Use [Roblox production](../romanum-roblox-production/SKILL.md) for profile ownership, durable mutation/replay and scoped cross-place or live-ops claims; paid receipt guidance alone does not protect those paths.
 
 Use [Roblox retention definitions](https://create.roblox.com/docs/production/analytics/retention) when evaluating return behaviour. Never silently export private economy data, player identifiers or derived reports into shared examples or skills.
 
