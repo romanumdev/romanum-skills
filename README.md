@@ -15,9 +15,10 @@ Portable Roblox research and design guides. Romanum's assistant and MCP read the
 | Creative | [Animated event shop](romanum-animated-event-shop/SKILL.md) | Decorated shop windows whose props pop in one by one and keep moving |
 | Creative | [Icon motion](romanum-icon-motion/SKILL.md) | Calm icon sets where one icon at a time performs a move that suits its material |
 | Creative | [3D and Blender workflow](romanum-3d-workflow/SKILL.md) | Coherent object views, Blender modelling, materials and actual render comparisons |
+| Creative | [Character animation](romanum-character-animation/SKILL.md) | Reference-first biomechanics, locomotion, joint ownership and owner/observer playback |
 | Creative | [Expressive dialogue](expressive-dialogue/SKILL.md) | Content-fit dialogue, expressive text and coordinated reactions |
 | Environment | [Luminous water](roblox-luminous-water/SKILL.md) | Rolling blue-cyan water, surface detail, glints and selective foam |
-| Creative | [Layered VFX](romanum-layered-vfx/SKILL.md) | Timed ability effects, Blender mesh and texture layers, reusable image layers, lightning and charge-and-detonate ultimates |
+| Creative | [Layered VFX](romanum-layered-vfx/SKILL.md) | Timed ability effects, source-study craft, non-identifiable reusable VFX packs, Blender mesh/texture layers and ultimates |
 | Environment | [Stylized clouds](romanum-stylized-clouds/SKILL.md) | Curled cloud silhouettes, soft volume and day/night palettes |
 
 ## Use in an agent

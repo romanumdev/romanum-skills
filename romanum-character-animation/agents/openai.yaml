@@ -1,0 +1,4 @@
+interface:
+  display_name: "Romanum Character Animation"
+  short_description: "Reference-first Roblox character biomechanics, locomotion and multiplayer playback"
+  default_prompt: "Use $romanum-character-animation to research a real biomechanical motion reference first, define grip/stance/kinetic chain and joint ownership, build the R6/R15 motion, and review normal-speed gameplay playback."
